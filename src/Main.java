@@ -3,5 +3,4 @@ public class Main {
         System.out.println("Hello from Main method");
         System.out.println("hello world");
     }
-    
 }
