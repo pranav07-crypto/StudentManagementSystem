@@ -4,5 +4,6 @@ public class login {
         System.out.println("commit practice");
         System.out.println("this line is for git pull practical exercise");
         System.out.println("this line is for git  fetch execution");
+        System.out.println("git diff practical");
     }
 }   
